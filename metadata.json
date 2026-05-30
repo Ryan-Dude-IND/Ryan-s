@@ -1,0 +1,6 @@
+{
+  "name": "Orion QR",
+  "description": "Convert links, URLs, and text into high-quality QR codes instantly with geometric precision and customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
